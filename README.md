@@ -19,7 +19,13 @@
 
 ###
 
-<p align="center">As a graduate of Harran University's Web Design and Programming program, I am a Full-Stack Developer who combines my academic background with the dynamics of the modern software world. I transform complex problems into scalable and user-centric solutions using React, Next.js, Laravel, and Node.js, adhering to clean code principles. <br><br>I focus not only on writing code but also on developing end-to-end products that prioritize user experience (UX) and serve business goals. While leveraging the power of Laravel and Node.js on the backend, I build high-performance interfaces with Next.js and React on the frontend.</p>
+<p align="center">I am a Full-Stack Software Developer and a graduate of Harran University's Web Design and Programming program, specializing in building scalable, secure, and high-performance web applications.
+
+My expertise spans modern frontend development with React and Next.js, robust backend architectures with Laravel and Node.js, and database management with PostgreSQL.
+
+I focus on developing end-to-end digital solutions, particularly SaaS platforms, multi-tenant architectures, and API-driven applications. I prioritize clean code, maintainability, system performance, and exceptional user experiences.
+
+Passionate about software architecture and continuous learning, I aim to transform complex business requirements into reliable, sustainable, and production-ready software solutions.</p>
 
 ###
 
