@@ -1,5 +1,9 @@
 <div align="center">
-  <img height="200" <iframe src="https://giphy.com/embed/R3j926CoVe2HxHpIIt" width="480" height="269" style="" frameBorder="0" class="giphy-embed" allowFullScreen</iframe><p><a href="https://giphy.com/gifs/sony-pictures-de-spiderman-spider-man-brandnewday-R3j926CoVe2HxHpIIt">via GIPHY</a></p>  />
+  <img
+    src="https://media.giphy.com/media/R3j926CoVe2HxHpIIt/giphy.gif"
+    width="480"
+    alt="Spider-Man GIF"
+  />
 </div>
 
 ###
